@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <p>
+      <p class="js-result resultdisplay"></p>
+      <button  class="calculatorbutton"
+        onclick="
+        updatecalculation(1);
+        "
+      >
+        1
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(2);
+        "
+      >
+        2
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(3);
+        "
+      >
+        3
+      </button>
+      <button class="operatorbutton"
+        onclick="
+        updatecalculation(` + `);
+        "
+      >
+        +
+      </button>
+    </p>
+
+    <p>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(4);
+        "
+      >
+        4
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(5);
+        "
+      >
+        5
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(6);
+        "
+      >
+        6
+      </button>
+      <button class="operatorbutton"
+        onclick="
+        updatecalculation(` - `);
+        "
+      >
+        -
+      </button>
+    </p>
+
+    <p>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(7);
+        "
+      >
+        7
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(8);
+        "
+      >
+        8
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(9);
+        "
+      >
+        9
+      </button>
+      <button class="operatorbutton"
+        onclick="
+        updatecalculation(` * `);
+        "
+      >
+        *
+      </button>
+    </p>
+
+    <p>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(0);
+        "
+      >
+        0
+      </button>
+      <button class="calculatorbutton"
+        onclick="
+        updatecalculation(`.`);
+        "
+      >
+        .
+      </button>
+
+      <button class="calculatorbutton"
+        onclick="
+    calculation = eval(calculation).toString();
+
+     localStorage.setItem(`calculation`, calculation); 
+    displayresult(calculation);
+    "
+      >
+        =
+      </button>
+      
+      <button class="operatorbutton"
+        onclick="
+        updatecalculation(` / `);
+        "
+      >
+        /
+      </button>
+    </p>
+
+    <button  class="calculatorbutton" id="clearbutton"
+      onclick="
+    calculation = ``;
+      localStorage.setItem(`calculation`, calculation);
+    displayresult(calculation);
+    
+    "
+    >
+      Clear
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
